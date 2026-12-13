@@ -1,9 +1,32 @@
-# Brain Training
+<p align="center"><img src="screens/braintraining-icon.svg" width="96" height="96" alt="Brain Training icon"></p>
+
+<h1 align="center">Brain Training</h1>
+
+<p align="center"><b>100 brain games and a daily workout, fully offline.</b><br>A free Android app. No adverts, no tracking, no internet access.</p>
+
+<p align="center"><a href="https://torusapps.com/braintraining/"><b>Download Brain Training APK</b></a> &nbsp;·&nbsp; <a href="https://torusapps.com/apps/">All Torus apps</a> &nbsp;·&nbsp; <a href="https://torusapps.com/braintraining/privacy/">Privacy policy</a></p>
+
+<p align="center"><img src="screens/braintraining-1.webp" width="220" alt="Brain Training screen 1"> <img src="screens/braintraining-2.webp" width="220" alt="Brain Training screen 2"> <img src="screens/braintraining-3.webp" width="220" alt="Brain Training screen 3"></p>
+
+## About Brain Training
 
 Brain Training gives you a personalised daily workout from 100 exercises across ten areas, from memory and attention to maths and words, with 22,949 built-in questions. Progress, skill maps and profiles stay on the phone. No internet permission.
 
-**Download and details:** https://torusapps.com/braintraining/
+## Download the Brain Training APK
 
-This repository holds the release files. The source code is private.
+- **Official download:** [torusapps.com/braintraining](https://torusapps.com/braintraining/), with the app's screens, release notes and privacy X-ray.
+- **From GitHub:** the APK is attached to each release on the [Releases page](https://github.com/CustomGPTer/braintraining/releases).
+- **Needs:** Android 10 or later. **Works on:** phones, tablets, foldables.
+- **Updates:** the free [Torus Apps](https://torusapps.com/torusapps/) app installs every Torus app and keeps them up to date.
 
-Developed by Jonathan Jackson.
+## Privacy
+
+| Adverts | Trackers | Internet access |
+| :---: | :---: | :---: |
+| None | None | No |
+
+Full details: [privacy policy](https://torusapps.com/braintraining/privacy/) and [terms of use](https://torusapps.com/braintraining/terms/).
+
+---
+
+Brain Training is developed by Jonathan Jackson and is one of the free Android apps at [Torus Apps](https://torusapps.com/), all with no adverts and no tracking. Questions: [hello@torusapps.com](mailto:hello@torusapps.com).
