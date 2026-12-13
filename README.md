@@ -12,6 +12,18 @@
 
 Brain Training gives you a personalised daily workout from 100 exercises across ten areas, from memory and attention to maths and words, with 22,949 built-in questions. Progress, skill maps and profiles stay on the phone. No internet permission.
 
+### Training
+
+- **100 exercises:** Ten areas, each with games that get harder as you improve.
+- **Daily workout:** About ten minutes, built around your weaker areas.
+- **22,949 questions:** Built-in prompts, with recent questions kept out of the way.
+
+### Progress
+
+- **Training index:** One number out of 100, with accuracy and time trained.
+- **Skill map:** See each area at a glance.
+- **Profiles and backup:** Several people can train on one phone; encrypted backups go where you choose.
+
 ## Download the Brain Training APK
 
 - **Official download:** [torusapps.com/braintraining](https://torusapps.com/braintraining/), with the app's screens, release notes and privacy X-ray.
